@@ -1,0 +1,175 @@
+.button-shop222 {
+  background-color: #779611;
+  font-size: 32px;
+  color: aliceblue;
+  padding: 18px 70px;
+  border-radius: 40px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 120px;
+  color: #707070;
+}
+
+.shop {
+  display: flex;
+  align-items: center;
+  gap: 120px;
+  border-top: 2px solid #779611;
+  border-bottom: 2px solid #779611;
+}
+
+.shop-h2 {
+  color: #779611;
+  font-size: 48px;
+}
+
+
+.natural {
+  display: flex;
+  align-items: center;
+  gap: 120px;
+  border-top: 2px solid #779611;
+  border-bottom: 2px solid #779611;
+
+}
+
+.natural-h2 {
+  color: #779611;
+  font-size: 48px;
+}
+
+.natural-h4 {
+  color: #779611;
+}
+
+.pro-ul {
+  display: flex;
+  justify-content: space-between;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+.pro-li {
+  width: 31%;
+}
+
+.pro-li img {
+  width: 100%;
+}
+
+.fotter {
+  display: flex;
+  justify-content: space-between;
+
+}
+
+.pro-li-h4-1 {
+  color: #779611
+}
+
+.pro-h1 {
+  color: #779611
+}
+
+body,
+.shop-button,
+.button-shop222 {
+  font-family: "Yuyu Short", sans-serif;
+}
+
+.shop-h2,
+.pro-h1,
+.pro-li-h4-1,
+.pro-h1,
+.natural-h4,
+.natural-h2 {
+  font-family: "Sankofa Display", sans-serif;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Extra large: 1200px - 1399px */
+@media (max-width: 1400px) {
+  .container {
+    max-width: 1200px;
+  }
+}
+
+/* Large: 992px - 1199px */
+@media (max-width: 1199px) {
+  .container {
+    max-width: 960px;
+  }
+  .logo-link {
+  max-width: 200px;
+
+  img {
+    width: 100%
+  }
+
+}
+.shop222{width: 47%;}
+
+.natural-img {width: 47%;}
+}
+
+/* Medium: 768px - 991px */
+@media (max-width: 991px) {
+  .container {
+    max-width: 720px;
+  }
+  .shop {
+  gap: 50px;
+  
+}
+
+}
+
+/* Small: 576px - 767px */
+@media (max-width: 767px) {
+  .container {
+    max-width: 540px;
+  }
+
+  .shop-h2 {
+    font-size: 36px;
+  }
+
+  .button-shop222 {
+    font-size: 24px;
+    padding: 12px 50px;
+  }
+  .pro-ul { flex-wrap: wrap;}
+
+    .pro-li {
+width: 48% ;
+   
+  }
+}
+
+/* Extra small: 0px (320px) - 575px */
+@media (max-width: 575px) {
+  .container {
+    max-width: 100%;
+    padding: 0 15px;
+
+  }
+  img{width: 100%!important;}
+.shop {flex-direction: column}
+.pro-li {
+width: 100% ;
+   
+  }
+  .natural{flex-direction: column}
+}
+
+
